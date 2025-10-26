@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website for Dirtbag — South African hip hop artist blending English & Xhosa. Explore music, merch, and latest updates.">
+  <meta property="og:title" content="Dirtbag Official | Siphethe AmaHit">
+  <meta property="og:description" content="South African hip hop blending English & Xhosa — music for every hustle. Stream, shop, and stay updated.">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630?text=Dirtbag+Official">
+  <meta property="og:url" content="https://dirtbagofficial.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Dirtbag Official | Siphethe AmaHit</title>
+  <style>
+    :root {
+      --bg-color: #000;
+      --text-color: #fff;
+      --card-bg: #111;
+      --accent-color: #f00;
+    }
+    [data-theme='light'] {
+      --bg-color: #fff;
+      --text-color: #000;
+      --card-bg: #f4f4f4;
+      --accent-color: #c00;
+    }
+    body {margin:0; font-family: Arial, sans-serif; background: var(--bg-color); color: var(--text-color); transition: 0.5s;}
+    header, footer {padding: 20px; text-align:center; background: var(--card-bg);}
+    nav a {margin: 0 10px; color: var(--text-color); text-decoration:none;}
+    nav a:hover {text-decoration: underline; color: var(--accent-color);}
+    .theme-toggle {position:fixed; top:20px; right:20px; background: var(--accent-color); color:#fff; border:none; padding:10px; border-radius:50%; cursor:pointer; z-index:1000;}
+    #subscribeModal {display:flex; justify-content:center; align-items:center; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:9999;}
+    .modal-content {background:#111; padding:30px; border-radius:10px; text-align:center; max-width:350px; width:80%;}
+    .modal-content input[type=email]{padding:10px; border-radius:5px; width:80%; margin:10px 0; border:none;}
+    .modal-content input[type=submit]{background:#000; color:#fff; padding:10px 15px; border-radius:5px; border:none; cursor:pointer;}
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+  <div id="subscribeModal">
+    <div class="modal-content">
+      <h3>Join the Dirtbag Fam 💥</h3>
+      <p>Subscribe to get early access to music, merch & updates!</p>
+      <form id="subscribeForm">
+        <input type="email" name="EMAIL" placeholder="Your email" required>
+        <br>
+        <input type="submit" value="Subscribe">
+      </form>
+      <p id="successMsg" style="display:none; color:#0f0; margin-top:10px;">Subscribed! Thanks for joining 💥</p>
+    </div>
+  </div>
+
+  <header>
+    <h1>Dirtbag Official</h1>
+    <p>dirtbagofficial.com</p>
+    <nav>
+      <a href="#music">Music</a>
+      <a href="#store">Store</a>
+      <a href="#updates">Updates</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <footer>
+    <p>© 2025 Dirtbag Official — Built with ❤️ • dirtbagofficial.com</p>
+  </footer>
+
+  <script>
+    let theme = 'dark';
+    function toggleTheme() {
+      theme = theme === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+      document.querySelector('.theme-toggle').textContent = theme === 'light' ? '🌙' : '☀️';
+    }
+
+    const subscribeForm = document.getElementById('subscribeForm');
+    const successMsg = document.getElementById('successMsg');
+    subscribeForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      successMsg.style.display = 'block';
+      setTimeout(() => {
+        document.getElementById('subscribeModal').style.display = 'none';
+        successMsg.style.display = 'none';
+        subscribeForm.reset();
+      }, 2000);
+    });
+  </script>
+</body>
+</html>

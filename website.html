@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dirtbag Official | Music & Media</title>
+  <style>
+    body {margin:0; font-family: Arial, sans-serif; background:#000; color:#fff; transition:0.5s;}
+    header, footer {padding:20px; text-align:center; background:#111;}
+    nav a {margin:0 10px; color:#fff; text-decoration:none;}
+    nav a:hover {color:#f00;}
+    section {padding:40px 20px; max-width:1000px; margin:auto;}
+    .theme-toggle {position:fixed; top:20px; right:20px; background:#f00; color:#fff; border:none; padding:10px; border-radius:50%; cursor:pointer;}
+    .gallery img {width:100%; border-radius:10px;}
+    .gallery {display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px;}
+    .social a {margin:0 10px;}
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+  <header>
+    <h1>Dirtbag Official</h1>
+    <p>dirtbagofficial.com</p>
+    <nav>
+      <a href="#music">Music</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Social</a>
+    </nav>
+  </header>
+
+  <section id="music">
+    <h2>Listen to My Music</h2>
+    <!-- Example: Embed Spotify or YouTube -->
+    <!-- <iframe src="YOUR_EMBED_LINK" width="300" height="380" frameborder="0" allow="encrypted-media"></iframe> -->
+    <!-- Or add your own audio file -->
+    <!-- <audio controls><source src="/audio/song1.mp3" type="audio/mpeg">Your browser does not support audio.</audio> -->
+  </section>
+
+  <section id="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+      <!-- Add your images here -->
+      <!-- <img src="/images/photo1.jpg" alt="Photo 1"> -->
+      <!-- <img src="/images/photo2.jpg" alt="Photo 2"> -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Follow Me</h2>
+    <div class="social">
+      <!-- Add social links -->
+      <!-- <a href="https://instagram.com/YOUR_USERNAME" target="_blank">Instagram</a> -->
+      <!-- <a href="https://twitter.com/YOUR_USERNAME" target="_blank">Twitter</a> -->
+      <!-- <a href="https://facebook.com/YOUR_USERNAME" target="_blank">Facebook</a> -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Dirtbag Official — Built with ❤️ • dirtbagofficial.com</p>
+  </footer>
+
+  <script>
+    let theme = 'dark';
+    function toggleTheme() {
+      theme = theme === 'light' ? 'dark' : 'light';
+      document.body.style.background = theme === 'light' ? '#fff' : '#000';
+      document.body.style.color = theme === 'light' ? '#000' : '#fff';
+    }
+  </script>
+</body>
+</html>
